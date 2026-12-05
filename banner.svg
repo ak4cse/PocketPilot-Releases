@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="ogBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F8F7F4"/>
+      <stop offset="100%" stop-color="#EDEAE1"/>
+    </linearGradient>
+    <linearGradient id="ogCard" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#235C42"/>
+      <stop offset="100%" stop-color="#18432F"/>
+    </linearGradient>
+  </defs>
+  <!-- Background -->
+  <rect width="1200" height="630" fill="url(#ogBg)"/>
+  <!-- Subtle architectural circles -->
+  <circle cx="980" cy="315" r="340" fill="none" stroke="#E2DDD1" stroke-width="1.5"/>
+  <circle cx="980" cy="315" r="240" fill="none" stroke="#E2DDD1" stroke-width="1"/>
+
+  <!-- Left Column: Brand Lockup -->
+  <g transform="translate(88, 120)">
+    <!-- Squircle Icon (Option A2) -->
+    <rect width="84" height="84" rx="22" fill="#FFFFFF" stroke="#E6E3DC" stroke-width="1.5"/>
+    <g transform="scale(0.777)">
+      <path d="M36 44 L69 25 L58.5 56 L50.5 48.5 Z" fill="#5FB88C"/>
+      <path d="M50.5 48.5 L69 25 L54.5 52 Z" fill="#18422F" opacity="0.42"/>
+      <path d="M59.5 30.4 L69 25 L64.7 35.1 Z" fill="#B5692A"/>
+      <path d="M32 49 L54 60.5 L76 49 L76 67 C76 72.5 71.5 77 66 77 L42 77 C36.5 77 32 72.5 32 67 Z" fill="#235C42"/>
+      <path d="M32 49 L54 60.5 L76 49" fill="none" stroke="#6FC99D" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" opacity="0.88"/>
+    </g>
+    <!-- Wordmark -->
+    <text x="106" y="54" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="42" font-weight="700" letter-spacing="-1.2" fill="#191C19">Pocket<tspan fill="#235C42">Pilot</tspan></text>
+  </g>
+
+  <!-- Hero Headline -->
+  <text x="88" y="295" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="52" font-weight="700" letter-spacing="-1.5" fill="#191C19">Calm daily guidance</text>
+  <text x="88" y="358" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="52" font-weight="700" letter-spacing="-1.5" fill="#235C42">for your pocket money.</text>
+
+  <!-- Tagline (wrapped cleanly with generous margin before card) -->
+  <text x="88" y="418" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="400" fill="#5D635D">Your money. Your choices.</text>
+  <text x="88" y="448" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="22" font-weight="400" fill="#5D635D">PocketPilot helps you make the most of both.</text>
+
+  <!-- Feature Pills -->
+  <g transform="translate(88, 492)">
+    <rect width="178" height="42" rx="21" fill="#E3EFE8"/>
+    <text x="89" y="27" text-anchor="middle" font-family="Inter, sans-serif" font-size="15" font-weight="600" fill="#235C42">Today's Pocket</text>
+
+    <rect x="194" width="186" height="42" rx="21" fill="#E3EFE8"/>
+    <text x="287" y="27" text-anchor="middle" font-family="Inter, sans-serif" font-size="15" font-weight="600" fill="#235C42">100% Local-First</text>
+
+    <rect x="396" width="174" height="42" rx="21" fill="#FAF0E5"/>
+    <text x="483" y="27" text-anchor="middle" font-family="Inter, sans-serif" font-size="15" font-weight="600" fill="#B5692A">Zero Red Guilt</text>
+  </g>
+
+  <!-- Right Column: Tactile UI Metric Card Preview -->
+  <g transform="translate(790, 125)">
+    <rect width="320" height="380" rx="28" fill="#FFFFFF" stroke="#E6E3DC" stroke-width="2"/>
+    <text x="28" y="48" font-family="Inter, sans-serif" font-size="13" font-weight="600" letter-spacing="1.2" fill="#5D635D">TODAY'S POCKET</text>
+    <text x="28" y="114" font-family="Inter, sans-serif" font-size="54" font-weight="700" letter-spacing="-2" fill="#191C19">₹240</text>
+    <rect x="28" y="138" width="150" height="30" rx="15" fill="#E3EFE8"/>
+    <text x="103" y="158" text-anchor="middle" font-family="Inter, sans-serif" font-size="13" font-weight="600" fill="#235C42">4 days left in week</text>
+
+    <line x1="28" y1="196" x2="292" y2="196" stroke="#E6E3DC" stroke-width="1.5"/>
+
+    <text x="28" y="232" font-family="Inter, sans-serif" font-size="14" font-weight="500" fill="#5D635D">Weekly Envelope</text>
+    <text x="292" y="232" text-anchor="end" font-family="Inter, sans-serif" font-size="15" font-weight="600" fill="#191C19">₹960</text>
+
+    <text x="28" y="268" font-family="Inter, sans-serif" font-size="14" font-weight="500" fill="#5D635D">Actual Savings</text>
+    <text x="292" y="268" text-anchor="end" font-family="Inter, sans-serif" font-size="15" font-weight="600" fill="#235C42">₹1,200</text>
+
+    <rect x="28" y="302" width="264" height="50" rx="16" fill="url(#ogCard)"/>
+    <text x="160" y="333" text-anchor="middle" font-family="Inter, sans-serif" font-size="16" font-weight="600" fill="#FFFFFF">Log Expense</text>
+  </g>
+</svg>
