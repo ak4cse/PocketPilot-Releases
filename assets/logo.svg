@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="512" height="512">
+  <defs>
+    <linearGradient id="bgA2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FAF9F6"/>
+      <stop offset="100%" stop-color="#EFECE4"/>
+    </linearGradient>
+    <linearGradient id="pocketA2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#28684B"/>
+      <stop offset="100%" stop-color="#1C4B36"/>
+    </linearGradient>
+    <linearGradient id="wingA2" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#4DA67B"/>
+      <stop offset="100%" stop-color="#6FC99D"/>
+    </linearGradient>
+  </defs>
+  <!-- Background (faint outer hairline ring removed for clean launcher legibility) -->
+  <rect width="108" height="108" fill="url(#bgA2)"/>
+
+  <!-- Pilot wing: shifted up-left & steeper angle, safely inside 66% adaptive safe zone -->
+  <path d="M36 44 L69 25 L58.5 56 L50.5 48.5 Z" fill="url(#wingA2)"/>
+  <!-- Higher-contrast inner fold shadow -->
+  <path d="M50.5 48.5 L69 25 L54.5 52 Z" fill="#18422F" opacity="0.42"/>
+  <!-- Warm Ochre directional nose tip -->
+  <path d="M59.5 30.4 L69 25 L64.7 35.1 Z" fill="#B5692A"/>
+
+  <!-- Tactile Pocket Envelope Front (comfortably inside 66dp safe zone) -->
+  <path d="M32 49 L54 60.5 L76 49 L76 67 C76 72.5 71.5 77 66 77 L42 77 C36.5 77 32 72.5 32 67 Z" fill="url(#pocketA2)"/>
+  <!-- Thickened Luminous Sage pocket rim highlight for 48dp-60dp legibility -->
+  <path d="M32 49 L54 60.5 L76 49" fill="none" stroke="#6FC99D" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" opacity="0.88"/>
+</svg>

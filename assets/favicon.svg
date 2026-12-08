@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 108 108" width="32" height="32">
+  <!-- Crisp Favicon (Option A2) -->
+  <rect width="108" height="108" rx="26" fill="#235C42"/>
+  <path d="M34 43 L70 23 L59 56 L50 48 Z" fill="#5FB88C"/>
+  <path d="M50 48 L70 23 L54.5 52 Z" fill="#18422F" opacity="0.42"/>
+  <path d="M60 28.5 L70 23 L65.5 33.5 Z" fill="#E29D5E"/>
+  <path d="M30 48 L54 60.5 L78 48 L78 68 C78 74 73 79 67 79 L41 79 C35 79 30 74 30 68 Z" fill="#F8F7F4"/>
+</svg>
